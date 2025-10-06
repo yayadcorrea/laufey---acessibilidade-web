@@ -1,0 +1,251 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
+
+:root {
+    --laranja-claro: #080808;
+    --alto-contraste-fundo: #5d87a0;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-cabecalho: #DCE4FC; 
+    --alto-contraste-link: #ffffff;
+    --alto-contraste-opções: #000000;
+    --alto-contraste-galeria: #426275;
+    --cor-destaque: #ffffff;
+
+    /* 🔹 Variáveis de acessibilidade */
+    --acessibilidade-botao: #000000;
+    --acessibilidade-botao-hover: #000000;
+}
+
+body {
+    background-color: #DCE4FC;
+    font-size: 1rem;
+    font-family: 'Montserrat';
+}
+
+header {
+    background-color: #5d87a0;
+    box-shadow: 0 10px 50px #5d87a0;
+}
+
+section {
+    padding-bottom: 5rem;
+}
+
+.nav-link {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.inicio-fundo {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    background-position: right;
+    border-radius: 80px;
+    width: 100%;
+    height: 606px;
+    padding: 40px;
+    margin: 0 auto;
+}
+
+/* posicionamento para a imagem à direita */
+.img-inicio {
+    position: absolute;
+    right: 0;
+    top: 18rem;
+    width: 45rem;
+    height: auto;
+}
+
+.esquerda-conteudo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.botao-inicio {
+    background-color: var(--laranja-claro);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    align-content: center;
+}
+
+.display-4 {
+    text-shadow: -5px 5px var(--laranja-claro);
+}
+
+#tropicalia {
+    position: relative;
+    padding-top: 5rem;
+    margin-top: 3rem;
+    margin-bottom: 3rem;
+    background: url('img/flor.png') top right no-repeat,
+        url('img/flor-esquerda.png') bottom left no-repeat;
+    background-size: 180px 180px;
+}
+
+#tropicalia .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+h2 {
+    font-family: 'CoComic+Relief', cursive;
+    font-size: 3.0em;
+    font-weight: 900;
+    font-style: normal;
+    color: var(--laranja-claro);
+}
+
+#galeria {
+    background-color: #FAF4F4;
+}
+
+.fundo-galeria {
+    background: url('img/flor-bottom-direita.png') bottom right no-repeat;
+    background-size: 180px 180px;
+}
+
+#contato {
+    background-image: url('img/4965007.jpg');
+    background-size: cover;
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: #000000;
+    border: none;
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #F1EDEF;
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+    background-color: var(--acessibilidade-botao);
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+    background-color: var(--acessibilidade-botao);
+    color: #ffffff;
+    border: none;
+    padding: 0.6rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.opcoes-acessibilidade button:hover {
+    background-color: var(--acessibilidade-botao-hover);
+}
+
+.apresenta-lista {
+    display: none;
+}
+
+.interativa {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+
+.interativa:hover {
+    transform: scale(1.1);
+}
+
+.esquerda-conteudo h1 {
+    text-shadow: none !important;
+    font-family: 'Comic+Relief', cursive;
+}
+
+.titulo-personalizado {
+    font-size: 45px;
+    font-weight: 'Comic+Relief', cursive;
+    font-weight: 900;
+    color: black;
+}
+
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste header {
+    background-color: var(--alto-contraste-cabecalho);
+}
+
+.alto-contraste footer,
+.alto-contraste .formulario {
+    background-color: var(--alto-contraste-galeria);
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .nav-link {
+    color: var(--alto-contraste-opções);
+}
+
+.alto-contraste .botao-inicio,
+.alto-contraste .formulario button,
+.alto-contraste .btn-primary {
+    background-color: var(--alto-contraste-link);
+    color: var(--alto-contraste-fundo);
+}
+
+.alto-contraste #tropicalia {
+    background: none;
+}
+
+.alto-contraste #galeria {
+    background-color: var(--alto-contraste-galeria);
+}
+
+.alto-contraste h2,
+.alto-contraste .titulo-personalizado {
+    color: var(--alto-contraste-texto);
+}
+
+.alto-contraste .opcoes-acessibilidade button {
+    background-color: var(--acessibilidade-botao);
+    color: var(--alto-contraste-fundo);
+}
+
+.imagem-animada {
+    border-radius: 20px;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.imagem-animada:hover {
+    transform: scale(1.1);
+}
